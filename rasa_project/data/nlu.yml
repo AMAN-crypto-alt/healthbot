@@ -1,0 +1,53 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - namaste
+    - नमस्ते
+    - హలో
+    - ಹೆಲೋ
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - फिर मिलेंगे
+    - ಬೆನೆಗ
+
+- intent: symptoms_query
+  examples: |
+    - I have fever and cough
+    - what are symptoms of dengue?
+    - signs of malaria
+    - मुझे बुखार और खांसी है
+    - ಜ್ವರ ಉಂಟು ಮತ್ತು ಹಸಿವು ಇದೆ
+    - डेंगी के लक्षण क्या हैं?
+    - ಡೆಂಗಿ ಲಕ್ಷಣಗಳು ಏನು?
+
+- intent: vaccine_schedule
+  examples: |
+    - vaccine schedule
+    - vaccine near me
+    - check vaccine for 560001
+    - वैक्सीन शेड्यूल
+    - ಲಸಿಕೆ ವೇಳಾಪಟ್ಟಿ
+    - माझ्या पिनसाठी लस तपासा 411001
+
+- intent: outbreaks
+  examples: |
+    - outbreaks
+    - any outbreaks nearby
+    - क्या आसपास कोई रोग फैला है?
+    - ಸುತ್ತಲು ಯಾವ ಆರೋಗ್ಯ ಎಚ್ಚರಿಕೆಗಳು ಇವೆ?
+
+- intent: subscribe
+  examples: |
+    - subscribe
+    - start
+    - सब्सक्राइब
+    - ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ

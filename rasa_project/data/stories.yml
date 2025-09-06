@@ -1,0 +1,19 @@
+version: "3.1"
+
+stories:
+- story: greet path
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- story: check outbreaks
+  steps:
+    - intent: outbreaks
+    - action: utter_outbreaks
+
+- story: vaccine schedule flow
+  steps:
+    - intent: vaccine_schedule
+    - action: utter_ask_pincode
+    - intent: symptoms_query
+    - action: utter_vaccine_info

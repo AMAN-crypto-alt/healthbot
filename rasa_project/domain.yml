@@ -1,0 +1,25 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - symptoms_query
+  - vaccine_schedule
+  - outbreaks
+  - subscribe
+
+responses:
+  utter_greet:
+    - text: "Hello! I can provide preventive healthcare info, vaccination schedules, and outbreak alerts. For emergencies, contact your local health center."
+
+  utter_goodbye:
+    - text: "Stay safe — reach out if you need more info."
+
+  utter_ask_pincode:
+    - text: "Please send your 6-digit pincode so I can check vaccine sessions in your area."
+
+  utter_outbreaks:
+    - text: "Here are recent outbreak alerts:\n{{OUTBREAKS}}"
+
+  utter_vaccine_info:
+    - text: "Checking vaccine sessions for pin {{pincode}}:\n{{COWIN_PIN}}"
